@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://realestatebenjamin.com/sitemap.xml
